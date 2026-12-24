@@ -1,20 +1,34 @@
 # Abdulmalik | Software Developer Portfolio
 
-The portfolio website of Abdulmalik, a software developer based in Ibadan, Nigeria. It shows my projects, skills and contact details.
+Portfolio website of Abdulmalik, a software developer in Ibadan, Nigeria.
 
-**Live site:** https://inarius-portfolio.vercel.app
+Live site: https://inarius-portfolio.vercel.app
 
 ## Projects
 
-- **Point of sale and accounting system.** A desktop system for a supermarket, built with Python, Tkinter and MySQL. Live demo: https://pos-system-demo-one.vercel.app/
-- **Trader Journey.** A trading practice game for beginners, built with JavaScript. Play it: https://tendollartrader.netlify.app
+| Project | Type | Stack |
+| --- | --- | --- |
+| Point of sale and accounting system | Client desktop app, in daily use | Python, Tkinter, MySQL |
+| Hospital management system | Client desktop app | Python |
+| Trader Journey | Trading practice game | JavaScript |
+| Shawarma Xpress | Ordering website | HTML, CSS, JavaScript |
+| Skoopay | Campus payments prototype | Fintech |
 
-## About this site
+Each project has its own case study page.
 
-A simple static website made with HTML and CSS. It has a home page and a case study page for each project. It is hosted on Vercel.
+## Structure
+
+```
+index.html        Home page
+projects/         One case study page per project
+assets/           Styles, scripts and images
+vercel.json       Hosting settings
+```
+
+## Run locally
+
+It is a static site. Open `index.html` in a browser, or run `python3 -m http.server` in this folder.
 
 ## Contact
 
-- Email: inarius836@gmail.com
-- Phone and WhatsApp: 08165753233
-- GitHub: https://github.com/InariusTech
+inarius836@gmail.com | 08165753233 | https://github.com/InariusTech

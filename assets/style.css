@@ -89,3 +89,43 @@ ul{margin:0;padding-left:18px}li{margin-bottom:7px;color:var(--mute)}li::marker{
 footer{border-top:1px solid var(--line);padding-block:28px;color:var(--mute);font-size:.9rem;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media (max-width:800px){nav{display:none}.about,.cards,.contact,.two,.pcard,.shots2{grid-template-columns:1fr}.skills{grid-template-columns:1fr}.hero{padding-block:56px 48px}section{padding-block:52px}.meta div{border-right:0;border-bottom:1px solid var(--line)}.meta div:last-child{border-bottom:0}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+/* v2 additions */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden;margin-top:44px}
+.stats div{padding:20px 22px;border-right:1px solid var(--line)}
+.stats div:last-child{border-right:0}
+.stats b{display:block;font:700 1.8rem Sora,sans-serif;letter-spacing:-.02em}
+.stats span{color:var(--mute);font-size:.9rem}
+.sub{color:var(--mute);max-width:62ch;margin:-14px 0 28px}
+.featured{margin-bottom:28px}
+.pgrid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.pgrid>*{min-width:0}
+.gcard{display:flex;flex-direction:column;border:1px solid var(--line);background:var(--surface);border-radius:14px;overflow:hidden;transition:border-color .2s}
+.gcard:hover{border-color:var(--blue)}
+.gcard .body{padding:22px;display:flex;flex-direction:column;flex:1}
+.gcard h3{font-size:1.25rem;margin:8px 0 8px}
+.gcard p{color:var(--mute);font-size:.95rem}
+.gcard .btns{margin-top:auto;padding-top:6px}
+.panel{display:flex;flex-direction:column;justify-content:flex-end;gap:4px;padding:26px;min-height:190px;color:#fff;text-decoration:none;position:relative;overflow:hidden}
+.panel::after{content:"";position:absolute;right:-40px;top:-40px;width:180px;height:180px;border-radius:50%;background:#ffffff14}
+.panel small{font:600 .75rem "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;opacity:.85}
+.panel strong{font:700 1.7rem/1.15 Sora,sans-serif;letter-spacing:-.02em}
+.panel.green{background:linear-gradient(135deg,#0a3b1f,#1f7a3d)}
+.panel.green strong span{color:#c8f169}
+.panel.teal{background:linear-gradient(135deg,#0b3a4a,#0a8fb5)}
+.panel.indigo{background:linear-gradient(135deg,#14224f,#3a5bd9)}
+.panel.dark{background:linear-gradient(135deg,#0a1328,#1d3a6e)}
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 24px 26px;color:var(--fg);margin:0}
+.tl li::before{content:"";position:absolute;left:-7px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--cyan);border:2px solid var(--bg)}
+.tl b{font-family:Sora,sans-serif}.tl span{display:block;color:var(--mute);font-size:.95rem}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.steps .card h3{font-size:1rem}.steps .card p{color:var(--mute);font-size:.92rem;margin:0}
+.stackrow{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.stackrow .card h3{font-size:.8rem;font:600 .78rem "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase;color:var(--cyan);margin-bottom:12px}
+.stackrow ul{list-style:none;padding:0}.stackrow li{color:var(--fg);margin-bottom:6px;font-size:.95rem}
+.vision{border:1px solid var(--line);background:var(--surface);border-radius:14px;padding:32px;display:grid;grid-template-columns:1.2fr 1fr;gap:36px}
+.vision>*{min-width:0}
+.vision h2{margin:8px 0 14px}
+.status{display:inline-block;font:600 .72rem "IBM Plex Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--mute)}
+@media (max-width:800px){.stats{grid-template-columns:1fr 1fr}.stats div:nth-child(2){border-right:0}.stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}.pgrid,.vision{grid-template-columns:1fr}.steps,.stackrow{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.steps,.stackrow{grid-template-columns:1fr}}
