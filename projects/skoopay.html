@@ -5,62 +5,92 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Skoopay | Abdulmalik</title>
 <meta name="description" content="Case study: Skoopay, a free pilot web app that helps Nigerian student unions, faculties and departments collect dues with one payment link and verifiable receipts.">
-<meta name="theme-color" content="#071022">
+<meta name="theme-color" content="#f1f3f6" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0a0d13" media="(prefers-color-scheme: dark)">
 <link rel="canonical" href="https://inarius-portfolio.vercel.app/projects/skoopay.html">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website"><meta property="og:title" content="Skoopay | Abdulmalik"><meta property="og:description" content="Case study: Skoopay, a free pilot web app that helps Nigerian student unions, faculties and departments collect dues with one payment link and verifiable receipts."><meta property="og:url" content="https://inarius-portfolio.vercel.app/projects/skoopay.html">
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css">
 </head>
-<body>
+<body class="p-skoopay">
 <header class="top"><div class="wrap">
   <a class="logo" href="/"><i>ID</i>Abdulmalik</a>
   <nav><a href="/#about">About</a><a href="/#projects">Projects</a><a href="/#stack">Skills</a><a href="/#vision">Vision</a><a href="/#contact">Contact</a></nav>
   <a class="btn sm" href="/#contact">Hire me</a>
 </div></header>
 <main class="wrap">
-  <p class="crumbs"><a href="/">Home</a> / <a href="/#projects">Projects</a> / Skoopay</p>
+  <p class="crumbs"><a href="/">home</a> / <a href="/#projects">projects</a> / skoopay</p>
   <div class="phero">
     <span class="mono tag-live">Own product &middot; Free pilot</span>
     <h1>Skoopay</h1>
-    <p class="lead">A web app that helps Nigerian student unions, faculties and departments collect dues and levies. One payment link, no account for students, and a receipt that can be verified.</p>
+    <p class="lead">A web app that helps Nigerian student unions, faculties and departments collect dues and levies. One payment link, no account for students, and a receipt that anyone can verify.</p>
     <div class="btns"><a class="btn" href="https://skoopay.vercel.app/" target="_blank" rel="noopener">Visit Skoopay</a><a class="btn alt" href="/#contact">Talk about Skoopay</a></div>
     <div class="meta">
       <div><span>Stage</span><b>Free pilot</b></div>
       <div><span>My role</span><b>Founder and developer</b></div>
       <div><span>For</span><b>Student bodies</b></div>
       <div><span>Students need</span><b>No account</b></div>
-      <div><span>Built by</span><b>InariusTech</b></div>
+      <div><span>Built with</span><b>Next.js and Supabase</b></div>
     </div>
+<figure class="shot"><div class="frame"><div class="tb"><i></i><i></i><i></i><u>skoopay.vercel.app</u></div><img src="/assets/skoopay-home.jpg" alt="Skoopay home page: Collect dues. Prove every payment." width="1100" height="760" loading="lazy"></div><figcaption>The landing page for treasurers and student bodies.</figcaption></figure>
   </div>
   <section>
     <div class="two">
-      <div><span class="mono">The idea</span><h2>Collecting dues should not be chaos</h2></div>
+      <div><span class="mono">The problem</span><h2>Dues arrive as screenshots</h2></div>
       <div>
-'        <p>Student unions, faculties and departments collect money for dues and levies all the time. Skoopay gives the treasurer one payment link to share on WhatsApp and class groups, so every student pays the same way.</p>
-        <p>It is built for campus groups, not for school fees.</p>
+        <p>Student unions, faculties and departments collect money all the time. It usually arrives as bank transfers and screenshots in a chat. It is hard to tell who has paid, and a screenshot is easy to fake.</p>
+        <p>Skoopay gives the treasurer one payment link per levy and gives each student a receipt that can be checked. It is built for campus groups, not for school fees.</p>
       </div>
     </div>
   </section>
   <section>
-    <span class="mono">How it works</span>
-    <h2>Three steps</h2>
-    <div class="steps" style="grid-template-columns:repeat(3,1fr)">
-      <div class="card"><h3>1. Create a levy</h3><p>The treasurer adds the amount, the deadline and the bank account. Skoopay makes the payment link.</p></div>
-      <div class="card"><h3>2. Students pay</h3><p>Students open the link, pay by bank transfer and upload proof. They do not need an account.</p></div>
-      <div class="card"><h3>3. Confirm and receipt</h3><p>The treasurer checks the bank alert and confirms. The student gets a receipt straight away.</p></div>
+    <span class="mono">The payment flow</span>
+    <h2>Every payment has a status and a trail</h2>
+    <div class="flow">
+      <div><span class="who">Treasurer</span><b>Create a levy</b><p>Amount, deadline and the bank account. Skoopay returns one payment link.</p></div>
+      <div><span class="who">Treasurer</span><b>Share the link</b><p>Post it in WhatsApp and class groups. Nothing to install.</p></div>
+      <div><span class="who">Student</span><b>Pay and upload proof</b><p>Pay by transfer, then enter name, matric number, date and bank, and upload the screenshot. Status: <span class="pill p">Pending</span></p></div>
+      <div><span class="who">Treasurer</span><b>Confirm or reject</b><p>Check the bank alert and tap once. <span class="pill c">Confirmed</span> or <span class="pill r">Rejected</span> with a reason. The student sees a receipt.</p></div>
     </div>
   </section>
   <section>
-    <span class="mono">Features</span>
-    <h2>Built for trust</h2>
-    <div class="cards">
-      <div class="card"><h3>For treasurers</h3><ul><li>See who has paid and who has not.</li><li>Confirm each payment after checking the bank alert.</li><li>Share one link for each levy.</li></ul></div>
-      <div class="card"><h3>For students</h3><ul><li>Pay without creating an account.</li><li>Get a receipt that can be checked on a public verification page.</li><li>Nothing to install. It works in the phone browser.</li></ul></div>
+    <span class="mono">Screens</span>
+    <h2>Plain on purpose</h2>
+    <div class="shots2">
+      <figure class="shot"><div class="frame"><div class="tb"><i></i><i></i><i></i><u>skoopay.vercel.app/how-verification-works</u></div><img src="/assets/skoopay-verification.jpg" alt="How verification works page" width="1100" height="760" loading="lazy"></div><figcaption>The page that explains the checks to students and treasurers.</figcaption></figure>
+      <figure class="shot"><div class="frame"><div class="tb"><i></i><i></i><i></i><u>skoopay.vercel.app/verify</u></div><img src="/assets/skoopay-receipt.jpg" alt="Public receipt check page" width="1100" height="760" loading="lazy"></div><figcaption>Anyone can check a receipt number that starts with SKP.</figcaption></figure>
     </div>
-    <p style="margin-top:20px;color:var(--mute);font-size:.9rem">Skoopay never asks for bank passwords, PINs or OTPs. It is a free pilot for student bodies. Interested in the pitch deck? <a href="/#contact">Contact me</a>.</p>
+    <p style="margin-top:20px;color:var(--mute);font-size:.9rem">The treasurer dashboard sits behind a login and holds real student records, so it is not shown here.</p>
+  </section>
+  <section>
+    <span class="mono">Built for trust</span>
+    <h2>Checks that stop bad payments</h2>
+    <div class="cards">
+      <div class="card"><h3>Against fake proof</h3><ul><li>One active payment per matric number for each levy.</li><li>The same screenshot cannot be used for two payments.</li><li>Every receipt has its own SKP number that can be checked on a public page.</li></ul></div>
+      <div class="card"><h3>Accountability</h3><ul><li>Every confirm or reject is recorded with who did it and when.</li><li>Rejections carry a reason the student can read.</li><li>A payment events table keeps the full history of each payment.</li></ul></div>
+      <div class="card"><h3>Privacy and safety</h3><ul><li>Proof files are stored privately and opened only through short lived signed links.</li><li>Only the treasurers of that student body can open them.</li><li>Too many attempts from one device are blocked.</li></ul></div>
+      <div class="card"><h3>For treasurers</h3><ul><li>Organisations and levies in one dashboard.</li><li>Import the class roster by matric number.</li><li>See who has not paid, and export confirmed and unpaid lists as CSV.</li></ul></div>
+    </div>
+  </section>
+  <section>
+    <span class="mono">Under the hood</span>
+    <h2>Technical decisions</h2>
+    <div class="tech">
+      <div class="card"><h3>Stack</h3><b>Next.js, React, TypeScript</b><p>Next.js 16 with React 19 and Tailwind 4. Hosted on Vercel.</p></div>
+      <div class="card"><h3>Data</h3><b>Supabase</b><p>Postgres for records, auth for treasurers, and private storage for proof files. The unpaid list is computed inside the database.</p></div>
+      <div class="card"><h3>Brand</h3><b>Navy and green</b><p>Trust first, with one clear action colour on every screen.</p><div class="palette"><i style="--c:#0a1628"></i><i style="--c:#00c26e"></i><i style="--c:#e8f9f2"></i></div></div>
+    </div>
+    <div class="two" style="margin-top:48px">
+      <div><span class="mono">Why it works this way</span><h2 style="font-size:clamp(1.5rem,3.4vw,2.1rem)">Manual first, gateway later</h2></div>
+      <div>
+        <p><b>Skoopay does not hold money.</b> Students pay by bank transfer straight into the student body's own account, so the pilot carries no payment risk and no gateway fees.</p>
+        <p><b>No student accounts.</b> A student only needs the link. This removes the biggest reason people give up on a form.</p>
+        <p><b>Online payments come later.</b> Trust and verification had to be right first. The next step is automatic checks with a payment partner.</p>
+        <p style="color:var(--mute);font-size:.9rem">Skoopay never asks for a bank password, PIN or OTP. Interested in the pilot or the pitch? <a href="/#contact">Contact me</a>.</p>
+      </div>
+    </div>
   </section>
   <section>
     <div class="next"><div><span class="mono">Next project</span><h2 style="margin:8px 0 0;font-size:1.4rem">Point of sale and accounting system</h2></div><div class="btns"><a class="btn alt" href="/projects/pos-system.html">View it</a><a class="btn" href="/#contact">Contact me</a></div></div>

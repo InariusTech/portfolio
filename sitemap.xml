@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://inarius-portfolio.vercel.app/</loc></url>
-  <url><loc>https://inarius-portfolio.vercel.app/projects/pos-system.html</loc></url>
-  <url><loc>https://inarius-portfolio.vercel.app/projects/hospital-system.html</loc></url>
-  <url><loc>https://inarius-portfolio.vercel.app/projects/trader-journey.html</loc></url>
-  <url><loc>https://inarius-portfolio.vercel.app/projects/shawarma-xpress.html</loc></url>
   <url><loc>https://inarius-portfolio.vercel.app/projects/skoopay.html</loc></url>
+  <url><loc>https://inarius-portfolio.vercel.app/projects/pos-system.html</loc></url>
+  <url><loc>https://inarius-portfolio.vercel.app/projects/shawarma-xpress.html</loc></url>
+  <url><loc>https://inarius-portfolio.vercel.app/projects/trader-journey.html</loc></url>
+  <url><loc>https://inarius-portfolio.vercel.app/projects/hospital-system.html</loc></url>
 </urlset>
